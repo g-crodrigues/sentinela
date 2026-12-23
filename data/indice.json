@@ -1,11 +1,11 @@
 {
  "versao": 2,
- "atualizado": "2026-12-23T02:33:30.378Z",
- "total": 7951,
+ "atualizado": "2026-12-23T10:23:36.728Z",
+ "total": 8013,
  "meses": [
   {
    "mes": "2026-12",
-   "n": 3437
+   "n": 3497
   },
   {
    "mes": "2026-11",
@@ -241,7 +241,7 @@
   },
   {
    "mes": "2022-01",
-   "n": 11
+   "n": 12
   },
   {
    "mes": "2021-12",
@@ -512,6 +512,10 @@
    "n": 1
   },
   {
+   "mes": "2016-03",
+   "n": 1
+  },
+  {
    "mes": "2016-02",
    "n": 2
   },
@@ -665,21 +669,21 @@
   }
  ],
  "fontes": {
+  "g-agri": {
+   "nome": "Agricultura e agricultores",
+   "estado": "ok",
+   "lidas": 100,
+   "relevantes": 55,
+   "novas": 8,
+   "ms": 610
+  },
   "g-pol": {
    "nome": "Política agrícola e apoios",
    "estado": "ok",
    "lidas": 100,
    "relevantes": 91,
    "novas": 1,
-   "ms": 431
-  },
-  "g-agri": {
-   "nome": "Agricultura e agricultores",
-   "estado": "ok",
-   "lidas": 100,
-   "relevantes": 44,
-   "novas": 0,
-   "ms": 881
+   "ms": 521
   },
   "g-flor": {
    "nome": "Floresta e incêndios",
@@ -687,7 +691,15 @@
    "lidas": 100,
    "relevantes": 85,
    "novas": 0,
-   "ms": 542
+   "ms": 442
+  },
+  "g-agua": {
+   "nome": "Água, regadio e seca",
+   "estado": "ok",
+   "lidas": 100,
+   "relevantes": 48,
+   "novas": 0,
+   "ms": 509
   },
   "g-merc": {
    "nome": "Mercados, culturas e pecuária",
@@ -695,47 +707,39 @@
    "lidas": 100,
    "relevantes": 67,
    "novas": 0,
-   "ms": 443
+   "ms": 435
   },
   "g-ue": {
    "nome": "União Europeia — agricultura e floresta",
    "estado": "ok",
    "lidas": 100,
-   "relevantes": 69,
+   "relevantes": 74,
    "novas": 0,
-   "ms": 384
-  },
-  "g-agua": {
-   "nome": "Água, regadio e seca",
-   "estado": "ok",
-   "lidas": 100,
-   "relevantes": 47,
-   "novas": 0,
-   "ms": 974
+   "ms": 427
   },
   "g-cult": {
    "nome": "Culturas e fileiras (detalhe)",
    "estado": "ok",
-   "lidas": 76,
-   "relevantes": 61,
+   "lidas": 77,
+   "relevantes": 62,
    "novas": 0,
-   "ms": 400
-  },
-  "g-pec": {
-   "nome": "Sanidade animal (detalhe)",
-   "estado": "ok",
-   "lidas": 100,
-   "relevantes": 27,
-   "novas": 0,
-   "ms": 555
+   "ms": 370
   },
   "g-rural": {
    "nome": "Mundo rural e organizações",
    "estado": "ok",
    "lidas": 100,
    "relevantes": 89,
-   "novas": 1,
-   "ms": 469
+   "novas": 0,
+   "ms": 476
+  },
+  "g-pec": {
+   "nome": "Sanidade animal (detalhe)",
+   "estado": "ok",
+   "lidas": 100,
+   "relevantes": 15,
+   "novas": 0,
+   "ms": 516
   },
   "publico-rss": {
    "nome": "Público",
@@ -743,15 +747,15 @@
    "lidas": 10,
    "relevantes": 0,
    "novas": 0,
-   "ms": 196
+   "ms": 131
   },
   "g-ue3": {
    "nome": "UE — orçamento e comércio",
    "estado": "ok",
    "lidas": 100,
-   "relevantes": 55,
-   "novas": 1,
-   "ms": 508
+   "relevantes": 56,
+   "novas": 0,
+   "ms": 458
   },
   "observador-rss": {
    "nome": "Observador",
@@ -759,66 +763,56 @@
    "lidas": 51,
    "relevantes": 0,
    "novas": 0,
-   "ms": 625
+   "ms": 149
+  },
+  "rtp-rss": {
+   "nome": "RTP Notícias",
+   "estado": "ok",
+   "lidas": 50,
+   "relevantes": 0,
+   "novas": 0,
+   "ms": 271
   },
   "eco": {
    "nome": "ECO",
    "estado": "ok",
    "lidas": 22,
-   "relevantes": 0,
-   "novas": 0,
-   "ms": 688
-  },
-  "rtp-rss": {
-   "nome": "RTP Notícias",
-   "estado": "ok",
-   "lidas": 100,
-   "relevantes": 0,
-   "novas": 0,
-   "ms": 1385,
-   "nota": "sem feed; via pesquisa site:rtp.pt"
+   "relevantes": 1,
+   "novas": 1,
+   "ms": 333
   },
   "g-publico": {
    "nome": "Público — só agroflorestal",
    "estado": "ok",
    "lidas": 100,
-   "relevantes": 59,
-   "novas": 0,
-   "ms": 450
+   "relevantes": 61,
+   "novas": 1,
+   "ms": 447
   },
   "g-expresso": {
    "nome": "Expresso — só agroflorestal",
    "estado": "ok",
    "lidas": 100,
-   "relevantes": 71,
-   "novas": 1,
-   "ms": 378
+   "relevantes": 74,
+   "novas": 0,
+   "ms": 391
   },
   "g-observador": {
    "nome": "Observador — só agroflorestal",
    "estado": "ok",
    "lidas": 100,
-   "relevantes": 24,
+   "relevantes": 35,
    "novas": 0,
-   "ms": 395
+   "ms": 443
   },
   "agroportal": {
    "nome": "Agroportal",
    "estado": "ok",
    "lidas": 100,
    "relevantes": 100,
-   "novas": 1,
-   "ms": 763,
+   "novas": 4,
+   "ms": 580,
    "nota": "sem feed; via pesquisa site:agroportal.pt"
-  },
-  "expresso-rss": {
-   "nome": "Expresso",
-   "estado": "ok",
-   "lidas": 100,
-   "relevantes": 2,
-   "novas": 0,
-   "ms": 2821,
-   "nota": "sem feed; via pesquisa site:expresso.pt"
   },
   "vidarural": {
    "nome": "Vida Rural",
@@ -826,15 +820,24 @@
    "lidas": 10,
    "relevantes": 10,
    "novas": 0,
-   "ms": 312
+   "ms": 299
+  },
+  "expresso-rss": {
+   "nome": "Expresso",
+   "estado": "ok",
+   "lidas": 100,
+   "relevantes": 3,
+   "novas": 0,
+   "ms": 2262,
+   "nota": "sem feed; via pesquisa site:expresso.pt"
   },
   "ambiente": {
    "nome": "Ambiente e território",
    "estado": "ok",
    "lidas": 100,
    "relevantes": 99,
-   "novas": 11,
-   "ms": 433
+   "novas": 30,
+   "ms": 451
   },
   "ec-agri": {
    "nome": "Comissão Europeia — agricultura",
@@ -842,48 +845,40 @@
    "lidas": 30,
    "relevantes": 14,
    "novas": 0,
-   "ms": 840
+   "ms": 780
   },
   "dre1": {
    "nome": "Diário da República — 1.ª série",
    "estado": "ok",
-   "lidas": 13,
-   "relevantes": 0,
-   "novas": 0,
-   "ms": 545
-  },
-  "dre2": {
-   "nome": "DR — 2.ª série, anúncios de procedimento",
-   "estado": "ok",
-   "lidas": 86,
-   "relevantes": 24,
-   "novas": 0,
-   "ms": 238
+   "lidas": 7,
+   "relevantes": 1,
+   "novas": 1,
+   "ms": 431
   },
   "vozdocampo": {
    "nome": "Voz do Campo",
    "estado": "ok",
-   "lidas": 34,
-   "relevantes": 34,
-   "novas": 1,
-   "ms": 3741,
+   "lidas": 36,
+   "relevantes": 36,
+   "novas": 0,
+   "ms": 3158,
    "nota": "sem feed; via pesquisa site:vozdocampo.pt"
+  },
+  "dre2": {
+   "nome": "DR — 2.ª série, anúncios de procedimento",
+   "estado": "ok",
+   "lidas": 49,
+   "relevantes": 16,
+   "novas": 16,
+   "ms": 333
   },
   "g-gov": {
    "nome": "Governo e institucional",
    "estado": "ok",
    "lidas": 100,
-   "relevantes": 64,
+   "relevantes": 65,
    "novas": 0,
-   "ms": 392
-  },
-  "agrimar": {
-   "nome": "Agricultura e Mar",
-   "estado": "ok",
-   "lidas": 10,
-   "relevantes": 10,
-   "novas": 0,
-   "ms": 5604
+   "ms": 453
   },
   "euractiv": {
    "nome": "Euractiv — Agrifood",
@@ -894,13 +889,21 @@
    "ms": 144,
    "erro": "sem entradas"
   },
+  "agrimar": {
+   "nome": "Agricultura e Mar",
+   "estado": "ok",
+   "lidas": 10,
+   "relevantes": 10,
+   "novas": 0,
+   "ms": 6271
+  },
   "efsa": {
    "nome": "EFSA",
    "estado": "ok",
    "lidas": 30,
    "relevantes": 0,
    "novas": 0,
-   "ms": 572
+   "ms": 578
   },
   "arc2020": {
    "nome": "ARC2020 (PAC)",
@@ -908,7 +911,7 @@
    "lidas": 10,
    "relevantes": 9,
    "novas": 0,
-   "ms": 2226
+   "ms": 1945
   },
   "flf": {
    "nome": "Frutas, Legumes e Flores",
@@ -916,12 +919,19 @@
    "lidas": 0,
    "relevantes": 0,
    "novas": 0,
-   "ms": 16949,
+   "ms": 16972,
    "erro": "fetch failed"
   }
  },
  "entrada": [],
  "execucoes": [
+  {
+   "em": "2026-12-23T10:23:36.728Z",
+   "novas": 62,
+   "fontesOk": 29,
+   "fontes": 31,
+   "entrada": 0
+  },
   {
    "em": "2026-12-23T02:33:30.378Z",
    "novas": 17,
@@ -1247,13 +1257,6 @@
   {
    "em": "2026-12-06T08:57:08.393Z",
    "novas": 22,
-   "fontesOk": 29,
-   "fontes": 31,
-   "entrada": 0
-  },
-  {
-   "em": "2026-12-06T01:03:17.661Z",
-   "novas": 24,
    "fontesOk": 29,
    "fontes": 31,
    "entrada": 0
